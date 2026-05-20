@@ -1,0 +1,6 @@
+ID,Text,Comment
+Good.Charcoal.DisplayName,"Charcoal",
+Good.Charcoal.PluralDisplayName,"Charcoal",
+Building.Kiln.Description,Able to turn logs into charcoal.,
+Building.Kiln.DisplayName,Kiln,
+Building.Kiln.FlavorDescription,"Just like making black gold!",

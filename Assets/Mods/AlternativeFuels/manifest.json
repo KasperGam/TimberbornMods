@@ -1,0 +1,13 @@
+{
+  "Name": "Alternative Fuels",
+  "Version": "1.0.0.0",
+  "Id": "GhostMod.AlternativeFuels",
+  "MinimumGameVersion": "1.0.0.0",
+  "Description": "Base mod allowing for other mods to specify goods that work as alternatives to existing fuels for recipes.",
+  "RequiredMods": [
+    {
+      "Id": "Harmony",
+      "MinimumVersion": "2.4.1"
+    }
+  ]
+}

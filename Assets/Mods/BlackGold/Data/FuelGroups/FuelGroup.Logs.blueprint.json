@@ -1,0 +1,12 @@
+{
+  "FuelGroupSpec": {
+    "BaseFuel": "Log",
+    "AlternativeFuels": [
+      {
+        "Fuel": "Charcoal",
+        "FuelCyclesMultiplier": 3.0,
+        "FuelCapacityMultiplier": 1.0
+      }
+    ]
+  }
+}

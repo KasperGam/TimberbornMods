@@ -1,0 +1,25 @@
+{
+  "GoodSpec": {
+    "Id": "Charcoal",
+    "BackwardCompatibleIds": [],
+    "ConsumptionEffects": [],
+    "GoodType": "Box",
+    "StockpileVisualization": "Box",
+    "VisibleContainer": "Box",
+    "ContainerColor": {
+      "r": 0.1,
+      "g": 0.1,
+      "b": 0.1,
+      "a": 1.0
+    },
+    "ContainerMaterial": "",
+    "CarryingAnimation": "CarryOnArm",
+    "Weight": 2,
+    "GoodGroupId": "Materials",
+    "GoodOrder": 4010,
+    "Icon": "Sprites/Goods/CharcoalIcon",
+    "ForceImport": false,
+    "DisplayNameLocKey": "Good.Charcoal.DisplayName",
+    "PluralDisplayNameLocKey": "Good.Charcoal.PluralDisplayName"
+  }
+}

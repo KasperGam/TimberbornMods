@@ -1,0 +1,13 @@
+{
+  "Name": "Black Gold",
+  "Version": "1.0.0.0",
+  "Id": "GhostMod.BlackGold",
+  "MinimumGameVersion": "1.0.0.0",
+  "Description": "Adds new buildings for processing wood into charcoal, and uses for it!",
+  "RequiredMods": [
+    {
+      "Id": "GhostMod.AlternativeFuels",
+      "MinimumVersion": "1.0.0.0"
+    }
+  ]
+}
